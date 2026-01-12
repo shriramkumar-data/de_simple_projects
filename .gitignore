@@ -1,0 +1,14 @@
+# Ignore processed data files
+data/processed/*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
